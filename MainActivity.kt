@@ -171,7 +171,7 @@ fun MayaAppV2(onSpeak: (String) -> Unit) {
     Box(
         modifier = Modifier
             .fillMaxSize()
-            .border(3.dp, rainbowBorder)
+            .border(3.dp, rainbowBorder, RoundedCornerShape(0.dp))
             .background(bgBrush)
     ) {
         Column(modifier = Modifier.fillMaxSize()) {
