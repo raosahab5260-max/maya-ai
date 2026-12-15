@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Maya AI</string>
+    <string name="accessibility_desc">Maya ko screen padhne aur aapke kehne par tap/scroll karne ke liye Accessibility permission chahiye.</string>
+</resources>
